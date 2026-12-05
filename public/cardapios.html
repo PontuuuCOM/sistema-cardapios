@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cardápios - Sistema</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div id="menu"></div>
+  <main class="container">
+    <h1>Cardápios</h1>
+    <div id="avisos"></div>
+
+    <a href="/cardapio-form.html" class="btn">+ Novo Cardápio</a>
+
+    <!-- AT17: tela de busca -->
+    <form id="form-busca" class="busca">
+      <input type="text" id="busca-q" class="input" placeholder="Buscar por nome...">
+      <button type="submit" class="btn">Buscar</button>
+    </form>
+
+    <table class="tabela">
+      <thead>
+        <tr><th>Nome</th><th>Produtos</th><th>Ativo</th><th>Ações</th></tr>
+      </thead>
+      <tbody id="tabela-corpo"></tbody>
+    </table>
+  </main>
+
+  <script src="/js/comum.js"></script>
+  <script src="/js/cardapios.js"></script>
+</body>
+</html>

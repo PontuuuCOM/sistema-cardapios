@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pedidos - Sistema</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div id="menu"></div>
+  <main class="container">
+    <h1>Pedidos</h1>
+    <div id="avisos"></div>
+
+    <a href="/pedido-form.html" class="btn">+ Novo Pedido</a>
+
+    <!-- AT26: tela de busca -->
+    <form id="form-busca" class="busca">
+      <input type="text" id="busca-q" class="input" placeholder="Buscar por cliente...">
+      <select id="busca-status" style="max-width:160px">
+        <option value="">Todos os status</option>
+        <option value="aberto">Aberto</option>
+        <option value="finalizado">Finalizado</option>
+        <option value="cancelado">Cancelado</option>
+      </select>
+      <button type="submit" class="btn">Buscar</button>
+    </form>
+
+    <table class="tabela">
+      <thead>
+        <tr><th>Nº</th><th>Cliente</th><th>Data</th><th>Status</th><th>Total</th><th>Ações</th></tr>
+      </thead>
+      <tbody id="tabela-corpo"></tbody>
+    </table>
+  </main>
+
+  <script src="/js/comum.js"></script>
+  <script src="/js/pedidos.js"></script>
+</body>
+</html>

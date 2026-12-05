@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Novo Pedido - Sistema</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div id="menu"></div>
+  <main class="container">
+    <h1>Novo Pedido</h1>
+    <div id="avisos"></div>
+
+    <!-- AT21: tela de cadastro (campos definidos na AT20) -->
+    <form id="form-pedido" class="card" novalidate>
+      <div class="campo">
+        <label for="cliente">Nome do cliente *</label>
+        <input type="text" id="cliente" class="input" maxlength="100">
+      </div>
+
+      <div class="campo">
+        <label>Itens do pedido *</label>
+        <div id="itens"></div>
+        <button type="button" id="btn-add-item" class="btn btn-secundario btn-pequeno">+ Adicionar item</button>
+      </div>
+
+      <p><strong>Total: <span id="total">R$ 0,00</span></strong></p>
+
+      <button type="submit" class="btn">Salvar pedido</button>
+      <a href="/pedidos.html" class="btn btn-secundario">Cancelar</a>
+    </form>
+  </main>
+
+  <script src="/js/comum.js"></script>
+  <script src="/js/pedido-form.js"></script>
+</body>
+</html>

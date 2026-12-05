@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cardápio - Sistema</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div id="menu"></div>
+  <main class="container">
+    <h1 id="titulo">Novo Cardápio</h1>
+    <div id="avisos"></div>
+
+    <!-- AT07: tela de cadastro (campos definidos na AT06) -->
+    <form id="form-cardapio" class="card" novalidate>
+      <div class="campo">
+        <label for="nome">Nome do cardápio *</label>
+        <input type="text" id="nome" class="input" maxlength="100">
+      </div>
+
+      <div class="campo">
+        <label for="descricao">Descrição</label>
+        <textarea id="descricao" rows="3"></textarea>
+      </div>
+
+      <!-- AT08: relacionamento com produtos -->
+      <div class="campo">
+        <label>Produtos do cardápio</label>
+        <div id="lista-produtos" class="lista-produtos">Carregando produtos...</div>
+      </div>
+
+      <div class="campo checkbox">
+        <input type="checkbox" id="ativo" checked>
+        <label for="ativo">Ativo</label>
+      </div>
+
+      <button type="submit" class="btn">Salvar</button>
+      <a href="/cardapios.html" class="btn btn-secundario">Cancelar</a>
+    </form>
+  </main>
+
+  <script src="/js/comum.js"></script>
+  <script src="/js/cardapio-form.js"></script>
+</body>
+</html>

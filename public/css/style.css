@@ -1,0 +1,106 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f5f7;
+  color: #222;
+}
+
+.navbar {
+  background: #1f3a5f;
+  padding: 12px 24px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.navbar a { color: #fff; text-decoration: none; }
+.navbar a:hover { text-decoration: underline; }
+.navbar .brand { font-weight: bold; font-size: 1.1rem; margin-right: 12px; }
+
+.container { max-width: 900px; margin: 24px auto; padding: 0 16px; }
+
+h1 { margin-top: 0; }
+
+.input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  font: inherit;
+}
+
+.campo { margin-bottom: 14px; }
+.campo label { display: block; margin-bottom: 4px; font-weight: bold; }
+.campo.checkbox label { display: inline; font-weight: normal; }
+
+.btn {
+  display: inline-block;
+  background: #2f6fd1;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  font: inherit;
+}
+.btn:hover { background: #2559a8; }
+.btn-secundario { background: #777; }
+.btn-secundario:hover { background: #5d5d5d; }
+.btn-perigo { background: #c0392b; }
+.btn-perigo:hover { background: #a02d21; }
+.btn-pequeno { padding: 4px 10px; font-size: 0.85rem; }
+
+.busca {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin: 16px 0;
+}
+.busca .input { max-width: 320px; }
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+.tabela th, .tabela td {
+  border: 1px solid #ddd;
+  padding: 8px 10px;
+  text-align: left;
+}
+.tabela th { background: #dbe5f5; }
+.tabela td.acoes { white-space: nowrap; }
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.alerta {
+  padding: 10px 14px;
+  border-radius: 4px;
+  margin-bottom: 14px;
+}
+.alerta-sucesso { background: #d4edda; color: #155724; }
+.alerta-erro { background: #f8d7da; color: #721c24; }
+.alerta ul { margin: 0; padding-left: 18px; }
+
+.erro { color: #c0392b; font-size: 0.85rem; }
+
+.item-linha {
+  display: grid;
+  grid-template-columns: 1fr 120px 40px;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.lista-produtos { max-height: 220px; overflow-y: auto; border: 1px solid #bbb; border-radius: 4px; padding: 8px; background: #fff; }
+.lista-produtos label { display: block; font-weight: normal; margin-bottom: 4px; }
+
+.status-aberto { color: #b9770e; font-weight: bold; }
+.status-finalizado { color: #1e8449; font-weight: bold; }
+.status-cancelado { color: #922b21; font-weight: bold; }

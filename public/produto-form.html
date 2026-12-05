@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Produto - Sistema</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div id="menu"></div>
+  <main class="container">
+    <h1 id="titulo">Novo Produto</h1>
+    <div id="avisos"></div>
+
+    <!-- AT02: tela de cadastro (campos definidos na AT01) -->
+    <form id="form-produto" class="card" novalidate>
+      <div class="campo">
+        <label for="nome">Nome do produto *</label>
+        <input type="text" id="nome" class="input" maxlength="100">
+      </div>
+
+      <div class="campo">
+        <label for="descricao">Descrição</label>
+        <textarea id="descricao" rows="3"></textarea>
+      </div>
+
+      <div class="campo">
+        <label for="preco">Preço (R$) *</label>
+        <input type="number" id="preco" class="input" step="0.01" min="0">
+      </div>
+
+      <div class="campo checkbox">
+        <input type="checkbox" id="ativo" checked>
+        <label for="ativo">Ativo</label>
+      </div>
+
+      <button type="submit" class="btn">Salvar</button>
+      <a href="/produtos.html" class="btn btn-secundario">Cancelar</a>
+    </form>
+  </main>
+
+  <script src="/js/comum.js"></script>
+  <script src="/js/produto-form.js"></script>
+</body>
+</html>
